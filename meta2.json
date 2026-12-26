@@ -1,0 +1,1 @@
+{"client_id":"https://cdn.jsdelivr.net/gh/alishbaa90/i13191-meta@main/meta2.json","client_name":"i13191-cimd","redirect_uris":["http://127.0.0.1:8123/callback"],"grant_types":["authorization_code","refresh_token"],"response_types":["code"],"token_endpoint_auth_method":"none","scope":"kilo-api:credits.redeem kilo-gateway:inference"}
